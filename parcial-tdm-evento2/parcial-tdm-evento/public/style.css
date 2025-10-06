@@ -1,0 +1,315 @@
+/* --- VARIABLES GLOBALES Y ESTILOS BASE --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root {
+    --color-dark-blue: #0F172A;
+    --color-slate-gray: #475569;
+    --color-light-gray: #F8FAFC;
+    --color-white: #FFFFFF;
+    --color-accent: #38BDF8; /* Un azul claro para acentos */
+    --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.06);
+    --border-radius-md: 12px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: var(--color-light-gray);
+    color: var(--color-slate-gray);
+}
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+section {
+    margin-bottom: 4rem;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2.25rem;
+    color: var(--color-dark-blue);
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+/* --- HEADER --- */
+header {
+    background-color: var(--color-dark-blue);
+    color: var(--color-white);
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.75rem;
+}
+
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* --- SECCIÓN DE INFORMACIÓN --- */
+.info-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+}
+
+.info-details {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.info-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--color-white);
+    padding: 1.25rem;
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.info-card i {
+    font-size: 1.5rem;
+    color: var(--color-accent);
+}
+
+.info-card h4 {
+    margin: 0 0 0.25rem 0;
+    color: var(--color-dark-blue);
+}
+
+.info-card p {
+    margin: 0;
+}
+
+.info-about img {
+    width: 100%;
+    border-radius: var(--border-radius-md);
+    margin-bottom: 1rem;
+}
+
+.info-about h3 {
+    font-size: 1.5rem;
+    color: var(--color-dark-blue);
+}
+
+/* --- SECCIÓN DE ARTISTAS Y ACTIVIDADES --- */
+#artistas h3 {
+    font-size: 1.75rem;
+    color: var(--color-dark-blue);
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.artist-card {
+    background: var(--color-white);
+    padding: 1.5rem;
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-sm);
+    position: relative;
+}
+
+.artist-card .tag {
+    background-color: #E0F2FE;
+    color: var(--color-accent);
+    padding: 0.25rem 0.75rem;
+    border-radius: 99px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+}
+
+.artist-card h4 {
+    margin: 0 0 0.25rem;
+    font-size: 1.25rem;
+    color: var(--color-dark-blue);
+}
+
+.artist-card .details {
+    font-weight: 600;
+    color: var(--color-dark-blue);
+    margin-bottom: 0.75rem;
+}
+
+.space-card {
+    position: relative;
+    border-radius: var(--border-radius-md);
+    overflow: hidden;
+    color: var(--color-white);
+}
+
+.space-card img {
+    width: 100%;
+    display: block;
+    filter: brightness(0.6);
+}
+
+.space-card .space-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 1.5rem;
+}
+
+.space-info h4 {
+    margin: 0 0 0.25rem;
+    font-size: 1.5rem;
+}
+.space-info p {
+    margin: 0;
+}
+
+
+/* --- FORMULARIO DE REGISTRO --- */
+.form-container {
+    max-width: 700px;
+    margin: 2rem auto;
+    background: var(--color-white);
+    padding: 2.5rem;
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+    flex: 1; /* Para que ocupen el mismo espacio en una fila */
+}
+
+.form-group label {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--color-dark-blue);
+}
+
+.form-group input, .form-group select {
+    padding: 0.8rem 1rem;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--color-dark-blue);
+    color: var(--color-white);
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-slate-gray);
+}
+
+
+/* --- FOOTER --- */
+footer {
+    background-color: var(--color-dark-blue);
+    color: var(--color-white);
+    padding-top: 4rem;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.footer-column h4 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-column p {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    opacity: 0.8;
+}
+
+.map-placeholder {
+    background-color: var(--color-slate-gray);
+    height: 150px;
+    border-radius: var(--border-radius-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.map-placeholder i {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.social-icons a {
+    color: var(--color-white);
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.social-icons a:hover {
+    opacity: 1;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 3rem;
+    padding: 1.5rem;
+    border-top: 1px solid var(--color-slate-gray);
+    opacity: 0.6;
+}
+
+/* --- ANIMACIÓN DE SCROLL (IDÉNTICA A LA ANTERIOR) --- */
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.6s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}
